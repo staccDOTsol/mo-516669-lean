@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # mo-516669-lean
 
 Standalone zero-import Lean `4.37.1` proof of the complete lower bound `a(n) >= n` for ALL `n >= 3` on [MathOverflow 516669](https://mathoverflow.net/questions/516669) ([google-deepmind/formal-conjectures#12854](https://github.com/google-deepmind/formal-conjectures/pull/12854)): maximum size `a(n)` of an erasure-minimal family of functions `Fin n -> Fin n`.
